@@ -26,12 +26,30 @@ export default function Hero() {
 
       <div className="mt-3 grid items-center gap-3 lg:grid-cols-[4.25rem_1fr]">
         <div className="hidden h-16 w-16 items-center justify-center border border-white lg:flex">
-          <div className="relative h-14 w-14">
-            <span className="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-white" />
-            <span className="absolute left-0 top-1/2 h-px w-full -translate-y-1/2 bg-white" />
-            <span className="absolute inset-3 rotate-45 border border-white" />
-            <span className="absolute inset-7 rounded-full bg-white" />
-          </div>
+          <svg
+            aria-hidden="true"
+            className="h-14 w-14 text-white"
+            viewBox="0 0 64 64"
+            focusable="false"
+          >
+            <path
+              d="M32 4c3 17 8 21 24 9-12 13-10 18 7 19-17 2-21 6-10 22-14-12-18-9-21 7-3-16-7-20-22-8 11-15 8-19-8-21 16-2 20-6 8-21 15 11 19 10 22-7Z"
+              fill="none"
+              stroke="currentColor"
+              strokeLinejoin="round"
+              strokeWidth="1.8"
+            />
+            <path
+              d="M32 12c2 11 6 14 17 7-8 8-7 12 5 13-12 1-15 4-8 15-9-8-12-6-14 5-2-11-5-13-15-5 7-10 5-13-6-15 11-1 14-4 6-14 10 7 13 6 15-6Z"
+              fill="none"
+              stroke="currentColor"
+              strokeLinejoin="round"
+              strokeWidth="1.2"
+            />
+            <path d="M32 0v64M0 32h64M9 9l46 46M55 9 9 55" stroke="currentColor" strokeOpacity="0.72" />
+            <circle cx="32" cy="32" r="5.2" fill="none" stroke="currentColor" strokeWidth="1.5" />
+            <circle cx="32" cy="32" r="1.9" fill="currentColor" />
+          </svg>
         </div>
         <div className="label-box micro-type flex min-h-16 items-center justify-center px-5 py-2 text-center text-[0.7rem] sm:text-sm lg:px-7 lg:text-[0.82rem]">
           IT LETS YOUR BRAIN KNOW SOMETHING FEELS GOOD / LOVE, SEX, RISK, STATUS,

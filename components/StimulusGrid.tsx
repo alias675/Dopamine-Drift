@@ -13,7 +13,7 @@ const featuredSpecimens: Array<{
 }> = [
   { kind: "brain", label: "REWARD CORTEX", title: "BRAIN / SIGNAL MAP" },
   { kind: "pill-bottle", label: "CHEMICAL INPUT", title: "PILLS / FAST SPIKE" },
-  { kind: "kiss-banana", label: "DESIRE OBJECT", title: "LOVE / SEX / SUGAR" }
+  { kind: "feed-random", label: "VARIABLE REWARD", title: "FEED / RISK / RANDOM" }
 ];
 
 export default function StimulusGrid() {

@@ -57,106 +57,17 @@ function PillBottle() {
   );
 }
 
-function KissBanana() {
-  const kisses = [
-    [127, 150, -18],
-    [178, 166, 10],
-    [235, 132, -12]
-  ];
-
-  return (
-    <g>
-      <path
-        d="M42 146c78 73 211 75 289-28-83 43-177 45-260 5-8 8-18 17-29 23Z"
-        fill="currentColor"
-      />
-      <path
-        d="M75 120c82 41 176 38 255-3"
-        fill="none"
-        stroke="#000"
-        strokeLinecap="round"
-        strokeWidth="9"
-      />
-      <path d="M39 146c-13 8-15 23-2 31 16-9 22-20 15-35Z" fill="currentColor" />
-      <path d="M320 117c14-21 26-29 38-25 4 17-4 29-25 38Z" fill="currentColor" />
-      {kisses.map(([x, y, rotate]) => (
-        <g key={`${x}-${y}`} transform={`rotate(${rotate} ${x} ${y})`}>
-          <ellipse cx={x - 10} cy={y - 5} rx="18" ry="8" fill="#000" />
-          <ellipse cx={x + 10} cy={y - 5} rx="18" ry="8" fill="#000" />
-          <ellipse cx={x - 11} cy={y + 8} rx="16" ry="7" fill="#000" />
-          <ellipse cx={x + 10} cy={y + 8} rx="16" ry="7" fill="#000" />
-          <path d={`M${x - 22} ${y + 1}c12 7 32 7 44 0`} stroke="currentColor" strokeWidth="4" />
-        </g>
-      ))}
-      <path d="M52 211c70 18 172 20 269-13" stroke="currentColor" strokeWidth="6" />
-    </g>
-  );
-}
-
 function IntimateContact() {
-  const pulseDots = [
-    [72, 64, 3],
-    [96, 48, 4],
-    [264, 48, 4],
-    [288, 64, 3],
-    [138, 188, 3],
-    [222, 188, 3]
-  ];
-
   return (
     <g>
-      <path
-        d="M50 231c-20-55-14-112 13-154 20-31 52-52 88-59 29 22 41 52 33 88-4 17 5 25 30 30-20 10-34 18-43 32-18 28-52 51-121 63Z"
-        fill="currentColor"
+      <image
+        href="/images/sex-silhouette-generated.png"
+        x="-4"
+        y="9"
+        width="368"
+        height="242"
+        preserveAspectRatio="xMidYMid meet"
       />
-      <path
-        d="M310 231c20-55 14-112-13-154-20-31-52-52-88-59-29 22-41 52-33 88 4 17-5 25-30 30 20 10 34 18 43 32 18 28 52 51 121 63Z"
-        fill="currentColor"
-      />
-      <g fill="#000" stroke="#000" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M128 77c14-12 31-14 49-5-10 14-25 20-45 18Z" />
-        <path d="M232 77c-14-12-31-14-49-5 10 14 25 20 45 18Z" />
-        <path d="M141 124c13-10 27-11 42-3-13 9-27 12-43 7Z" />
-        <path d="M219 124c-13-10-27-11-42-3 13 9 27 12 43 7Z" />
-        <path d="M139 150c17-17 34-17 41-3 7-14 24-14 41 3-18 18-64 18-82 0Z" />
-        <path d="M122 100c9 13 9 25 0 36M238 100c-9 13-9 25 0 36" fill="none" strokeWidth="7" />
-      </g>
-      <path
-        d="M67 155c30-16 58-20 84-12M293 155c-30-16-58-20-84-12"
-        fill="none"
-        stroke="#000"
-        strokeLinecap="round"
-        strokeWidth="7"
-      />
-      <path
-        d="M58 119h49l13 18 17-53 27 91 23-63 23 38 14-22h78"
-        fill="none"
-        stroke="currentColor"
-        strokeLinejoin="round"
-        strokeWidth="7"
-      />
-      <path
-        d="M145 151c18 24 52 24 70 0M151 164c19 17 39 17 58 0"
-        fill="none"
-        stroke="currentColor"
-        strokeLinecap="round"
-        strokeWidth="6"
-      />
-      <path
-        d="M180 90l8 25 27-8-19 20 20 19-28-7-8 27-8-27-28 7 20-19-19-20 27 8Z"
-        fill="currentColor"
-      />
-      <circle cx="180" cy="128" r="9" fill="#000" />
-      <path
-        d="M113 221c28-28 48-53 60-75M247 221c-28-28-48-53-60-75"
-        stroke="currentColor"
-        strokeLinecap="round"
-        strokeWidth="5"
-      />
-      {pulseDots.map(([cx, cy, r]) => (
-        <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r={r} fill="currentColor" />
-      ))}
-      <path d="M45 232c48-12 91-13 130-2 43 12 90 10 140-7" stroke="currentColor" strokeWidth="6" />
     </g>
   );
 }
@@ -272,6 +183,83 @@ function Trophy() {
   );
 }
 
+function FeedRandom() {
+  const tickerRows = [
+    { x: 48, y: 56, width: 218, rotate: -7, pulse: 34 },
+    { x: 79, y: 95, width: 236, rotate: 5, pulse: 72 },
+    { x: 42, y: 136, width: 250, rotate: -3, pulse: 48 }
+  ];
+
+  const scatter = [
+    [71, 38, 3],
+    [104, 221, 3],
+    [286, 48, 4],
+    [310, 207, 3],
+    [321, 83, 3],
+    [39, 185, 4]
+  ];
+
+  return (
+    <g>
+      <path
+        d="M36 42h244l28 28v141H36Z"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="8"
+      />
+      <path d="M280 42v31h30" fill="none" stroke="currentColor" strokeWidth="7" />
+      {tickerRows.map((row, index) => (
+        <g key={`${row.x}-${row.y}`} transform={`rotate(${row.rotate} 180 ${row.y + 17})`}>
+          <rect x={row.x} y={row.y} width={row.width} height="34" fill="currentColor" />
+          <circle cx={row.x + 22} cy={row.y + 17} r="8" fill="#000" />
+          <path
+            d={`M${row.x + 43} ${row.y + 13}h${row.width - 92}M${row.x + 43} ${row.y + 23}h${row.width - 132}`}
+            stroke="#000"
+            strokeWidth="5"
+          />
+          <rect x={row.x + row.width - 37} y={row.y + 8} width="21" height="18" fill="#000" />
+          <path
+            d={`M${row.x + row.width - 32} ${row.y + 17}h${10 + index * 3}`}
+            stroke="currentColor"
+            strokeWidth="4"
+          />
+          <path
+            d={`M${row.x + 8} ${row.y + 36}h${row.pulse}l8-14 12 28 11-42 13 34h${row.width - row.pulse - 75}`}
+            fill="none"
+            stroke="currentColor"
+            strokeLinejoin="round"
+            strokeWidth="5"
+          />
+        </g>
+      ))}
+      <path
+        d="M259 138l38-67 39 67Z"
+        fill="currentColor"
+      />
+      <path d="M297 91v28M297 128v9" stroke="#000" strokeLinecap="round" strokeWidth="8" />
+      <g transform="rotate(10 116 183)">
+        <path d="M83 169h82v50H83Z" fill="currentColor" />
+        <path d="M101 182h46M101 197h27" stroke="#000" strokeWidth="7" />
+        <path d="M75 161h82v50H75Z" fill="none" stroke="currentColor" strokeWidth="5" />
+      </g>
+      <path
+        d="M203 213c20-38 50-56 90-54M219 230c25-19 55-27 91-24"
+        fill="none"
+        stroke="currentColor"
+        strokeLinecap="round"
+        strokeWidth="6"
+      />
+      {scatter.map(([cx, cy, r]) => (
+        <circle key={`${cx}-${cy}`} cx={cx} cy={cy} r={r} fill="currentColor" />
+      ))}
+      <path
+        d="M318 166l8 20 22-4-18 14 12 20-20-10-14 18 4-23-21-8 23-4Z"
+        fill="currentColor"
+      />
+    </g>
+  );
+}
+
 function SparkEye() {
   return (
     <g>
@@ -296,8 +284,6 @@ function renderVisual(kind: StimulusVisualKind) {
       return <Brain />;
     case "pill-bottle":
       return <PillBottle />;
-    case "kiss-banana":
-      return <KissBanana />;
     case "intimate-contact":
       return <IntimateContact />;
     case "cigarette":
@@ -312,6 +298,8 @@ function renderVisual(kind: StimulusVisualKind) {
       return <SlotMachine />;
     case "trophy":
       return <Trophy />;
+    case "feed-random":
+      return <FeedRandom />;
     case "spark-eye":
       return <SparkEye />;
   }

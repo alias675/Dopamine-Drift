@@ -10,7 +10,6 @@ export type Stimulus = {
 export type StimulusVisualKind =
   | "brain"
   | "pill-bottle"
-  | "kiss-banana"
   | "intimate-contact"
   | "cigarette"
   | "runner"
@@ -18,15 +17,16 @@ export type StimulusVisualKind =
   | "phone"
   | "slot-machine"
   | "trophy"
+  | "feed-random"
   | "spark-eye";
 
 export const stimuli: Stimulus[] = [
   {
     slug: "sex",
     title: "SEX",
-    trigger: "BIOLOGICAL DRIVE",
+    trigger: "CONTACT / DESIRE",
     intensity: 82,
-    copy: "Ancient reward circuitry turns contact, anticipation, and novelty into a hard bright signal.",
+    copy: "Touch, desire, and anticipation turn ancient reward circuitry into a hard bright signal.",
     visual: "intimate-contact"
   },
   {
