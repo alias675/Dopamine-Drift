@@ -6,6 +6,10 @@ An interactive web poster drifting through dopamine, stimulus loops, and recepto
 
 ![Dopamine Drift preview](public/preview.png)
 
+## Live
+
+https://dopamine-drift-weld.vercel.app
+
 ## Overview
 
 `Dopamine Drift` is a monochrome frontend poster study about reward circuitry, overstimulation, craving, tolerance, and crash loops. It translates the visual language of xeroxed drug-warning ephemera, Y2K underground magazine layouts, neuroscience diagrams, halftone scans, and compressed typography into a modern Next.js interface.

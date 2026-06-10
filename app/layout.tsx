@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://dopamine-drift.vercel.app"),
+  metadataBase: new URL("https://dopamine-drift-weld.vercel.app"),
   title: "Dopamine Drift",
   description: "An interactive web poster drifting through dopamine, stimulus loops, and receptor noise.",
   authors: [{ name: "alias675" }],
